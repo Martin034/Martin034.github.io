@@ -1,0 +1,847 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "UM01 — Inscribed Disc",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "Kindred Artifact — God",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/0.png"
+			}
+		},
+		{
+			"name": "UM02 — Plague Doctor",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{B}",
+			"type": "Enchantment Creature — Doctor",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/1.png"
+			}
+		},
+		{
+			"name": "UM03 — Posessive Mask",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "Kindred Artifact — Equipment Horror",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/2.png"
+			}
+		},
+		{
+			"name": "UM14 — Reluctant Dimension Hopper",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{G}",
+			"type": "Enchantment Creature — Human",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/3.png"
+			}
+		},
+		{
+			"name": "UM05 — Joe Schmo",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}",
+			"type": "Enchantment Creature — Human",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/4.png"
+			}
+		},
+		{
+			"name": "UM06 — Luna 2",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Enchantment Artifact",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/5.png"
+			}
+		},
+		{
+			"name": "UM09 — Where the Dragons Went",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Kindred Artifact — Dragon",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/6.png"
+			}
+		},
+		{
+			"name": "UM07 — The Morgue",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Kindred Artifact — Zombie",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/7.png"
+			}
+		},
+		{
+			"name": "UM20 — Red Sea Object",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Enchantment Artifact",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/8.png"
+			}
+		},
+		{
+			"name": "UM08 — The Missing Number",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{U}",
+			"type": "Kindred Enchantment — Fractal",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/9.png"
+			}
+		},
+		{
+			"name": "RM01 — Cain",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{U}",
+			"type": "Legendary Artifact Creature — Human",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/10.png"
+			}
+		},
+		{
+			"name": "RM02 — Anantashesha",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{B}",
+			"type": "Legendary Enchantment Creature — Eel God",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/11.png"
+			}
+		},
+		{
+			"name": "RM03 — Able",
+			"rarity": "rare",
+			"mana_cost": "{7}{B}{R}",
+			"type": "Legendary Enchantment Artifact",
+			"collector_number": "42",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://martin034.github.io/sets/SCP-files/img/12_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/12_front.png"
+			}
+		},
+		{
+			"name": "RM04 — THE DEER",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{G}",
+			"type": "Legendary Enchantment Creature — Deer God",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/13.png"
+			}
+		},
+		{
+			"name": "RM05 — The Tickle Monster",
+			"rarity": "rare",
+			"mana_cost": "{G}{W}",
+			"type": "Legendary Enchantment Creature — Ooze",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/14.png"
+			}
+		},
+		{
+			"name": "RM06 — The Shy Guy",
+			"rarity": "rare",
+			"mana_cost": "{W}{B}",
+			"type": "Legendary Enchantment Creature — Horror",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/15.png"
+			}
+		},
+		{
+			"name": "RM09 — The Critic",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Legendary Enchantment Creature — Wizard",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/16.png"
+			}
+		},
+		{
+			"name": "RM07 — Hard to Destroy Reptile",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Legendary Enchantment Creature — Lizard Horror",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/17.png"
+			}
+		},
+		{
+			"name": "RM10 — Sauelsuesor",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Legendary Enchantment Creature — Angel",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/18.png"
+			}
+		},
+		{
+			"name": "RM08 — Lord Blackwood",
+			"rarity": "rare",
+			"mana_cost": "{X}{G}{U}",
+			"type": "Legendary Enchantment Creature — Slug Scout",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/19.png"
+			}
+		},
+		{
+			"name": "UM11 — The Clockwork Virus",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Enchantment Artifact — Aura",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/20.png"
+			}
+		},
+		{
+			"name": "UM12 — Read-Only Memory",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Sorcery — Arcane",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/21.png"
+			}
+		},
+		{
+			"name": "UM13 — The Flesh that Hates",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Kindred Enchantment — Aura Horror",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/22.png"
+			}
+		},
+		{
+			"name": "UM04 — Bigfoot",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{G}",
+			"type": "Enchantment Creature — Yeren",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/23.png"
+			}
+		},
+		{
+			"name": "UM15 — A Message From Dad",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}",
+			"type": "Kindred Artifact — Human",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/24.png"
+			}
+		},
+		{
+			"name": "UM16 — Obfuscation",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}",
+			"type": "Kindred Artifact — Construct",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/25.png"
+			}
+		},
+		{
+			"name": "UM17 — Zombie Virus",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Kindred Enchantment — Zombie Aura",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/26.png"
+			}
+		},
+		{
+			"name": "UM18 — Solve For Bear",
+			"rarity": "uncommon",
+			"mana_cost": "{X}{G}{U}",
+			"type": "Kindred Sorcery — Bear",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/27.png"
+			}
+		},
+		{
+			"name": "UM19 — The Clockworks",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Enchantment Artifact",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/28.png"
+			}
+		},
+		{
+			"name": "UM10 — The Hawk",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Artifact Creature — Bird Construct",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/29.png"
+			}
+		},
+		{
+			"name": "MM01 — The Administrator",
+			"rarity": "mythic",
+			"mana_cost": "{X}{W}{U}{B}",
+			"type": "Legendary Enchantment Creature — Avatar",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/30.png"
+			}
+		},
+		{
+			"name": "CW01 — Half-Cat",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Enchantment Creature — Cat",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/31.png"
+			}
+		},
+		{
+			"name": "CW02 — General-Beep",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact Creature — Robot Soldier",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/32.png"
+			}
+		},
+		{
+			"name": "CW03 — The White Dog",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment Creature — Dog",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/33.png"
+			}
+		},
+		{
+			"name": "UW04 — MTF S-9 Valkyries",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{W}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/34.png"
+			}
+		},
+		{
+			"name": "CW05 — MTF E-6 Village Idiots",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/35.png"
+			}
+		},
+		{
+			"name": "CW06 — Ethics Committee Employee",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Human Advisor",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/36.png"
+			}
+		},
+		{
+			"name": "UW07 — Low-Entropy Being",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Enchantment Creature — Elemental",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/37.png"
+			}
+		},
+		{
+			"name": "CW08 — MTF D-4 Minutemen",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/38.png"
+			}
+		},
+		{
+			"name": "UW09 — Industrial Revelation",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Artifact Creature — Construct Cleric",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/39.png"
+			}
+		},
+		{
+			"name": "CW10 — Space Dog",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment Creature — Dog",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/40.png"
+			}
+		},
+		{
+			"name": "UW08 — Murder Monster",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{W}",
+			"type": "Enchantment Creature — Horror Chef",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/41.png"
+			}
+		},
+		{
+			"name": "CW13 — Duck Pond",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Kindred Enchantment — Human",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/42.png"
+			}
+		},
+		{
+			"name": "CW15 — MTF Deployment",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Instant",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/43.png"
+			}
+		},
+		{
+			"name": "CU13 — D-Class Sentence",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/44.png"
+			}
+		},
+		{
+			"name": "CW12 — Containment Protocol",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Instant",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/45.png"
+			}
+		},
+		{
+			"name": "CU06 — Humans Go Home",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Enchantment Creature — Alien",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/46.png"
+			}
+		},
+		{
+			"name": "CU05 — Jaded Ring",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment Artifact — Equipment",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/47.png"
+			}
+		},
+		{
+			"name": "CU04 — Season Opener",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Artifact Enchantment",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/48.png"
+			}
+		},
+		{
+			"name": "CU12 — Knowledge",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Kindred Enchantment — Advisor",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/49.png"
+			}
+		},
+		{
+			"name": "CW14 — Combat Preparation",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/50.png"
+			}
+		},
+		{
+			"name": "CU14 — The Hanged King's Tragedy",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant — Arcane",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/51.png"
+			}
+		},
+		{
+			"name": "CB11 — MC&D Auction",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Sorcery",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/52.png"
+			}
+		},
+		{
+			"name": "CR02 — Scarlet Bride",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Warlock",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/53.png"
+			}
+		},
+		{
+			"name": "CR12 — Super Ball",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Enchantment Artifact",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/54.png"
+			}
+		},
+		{
+			"name": "CG07 — Most of an Allosaurus",
+			"rarity": "common",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Enchantment Creature — Dinosaur Skeleton",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/55.png"
+			}
+		},
+		{
+			"name": "CG15 — Whacky Halloween Fun Masks",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Kindred Equipment — Horrorr",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/56.png"
+			}
+		},
+		{
+			"name": "CW04 — Foundation Engineer",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Artificer",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/57.png"
+			}
+		},
+		{
+			"name": "CW07 — Experimental Jetpack",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact — Equipment",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/58.png"
+			}
+		},
+		{
+			"name": "UW06 — Star-Eyed Child",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment Creature — Child",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/59.png"
+			}
+		},
+		{
+			"name": "CW11 — A Harmless Kitten",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Enchantment Creature — Cat",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/60.png"
+			}
+		},
+		{
+			"name": "CW09 — MTF S-9 Valkyries",
+			"rarity": "common",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/61.png"
+			}
+		},
+		{
+			"name": "UW10 — Someone to watch over us",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Kindred Enchantment — Human",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/62.png"
+			}
+		},
+		{
+			"name": "CU01 — Site Researcher",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Human Scientist",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/63.png"
+			}
+		},
+		{
+			"name": "UB08 — Game Show of Death",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Instant — Arcane",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/64.png"
+			}
+		},
+		{
+			"name": "RW01 — On-Site Nuclear Warhead",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Sorcery",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/65.png"
+			}
+		},
+		{
+			"name": "RU01 — [REDACTED]",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "Legendary Enchantment Artifact",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/66.png"
+			}
+		},
+		{
+			"name": "RB01 — ●●|●●●●●|●●|●",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}",
+			"type": "Enchantment Creature — Horror",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/67.png"
+			}
+		},
+		{
+			"name": "MR01 — The Scarlet King",
+			"rarity": "mythic",
+			"mana_cost": "{4}{R}{R}{R}",
+			"type": "Legendary Enchantment Creature — Horror God",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/68.png"
+			}
+		},
+		{
+			"name": "CA05 — The Coffee Machine",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Enchantment Artifact",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/69.png"
+			}
+		},
+		{
+			"name": "UA04 — The Sculpture",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Artifact Creature — Scultpure",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/70.png"
+			}
+		},
+		{
+			"name": "RL01 — Site 19",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/71.png"
+			}
+		},
+		{
+			"name": "Secured/Contained",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/72.png"
+			}
+		},
+		{
+			"name": "CA06 — The rock that makes you procrastinate",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Enchantment Artifact",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/73.png"
+			}
+		},
+		{
+			"name": "Prisoner",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Prisoner",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/74.png"
+			}
+		},
+		{
+			"name": "Amnestic",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SCP-files/img/75.png"
+			}
+		}
+	]
+
+[rare(1)]
+	5 RM01 — Cain
+	5 RM02 — Anantashesha
+	5 RM03 — Able
+	5 RM04 — THE DEER
+	5 RM05 — The Tickle Monster
+	5 RM06 — The Shy Guy
+	5 RM09 — The Critic
+	5 RM07 — Hard to Destroy Reptile
+	5 RM10 — Sauelsuesor
+	5 RM08 — Lord Blackwood
+	5 MM01 — The Administrator
+	5 RW01 — On-Site Nuclear Warhead
+	5 RU01 — [REDACTED]
+	5 RB01 — ●●|●●●●●|●●|●
+	5 MR01 — The Scarlet King
+	5 RL01 — Site 19
+[uncommon(3)]
+	5 UM01 — Inscribed Disc
+	5 UM02 — Plague Doctor
+	5 UM03 — Posessive Mask
+	5 UM14 — Reluctant Dimension Hopper
+	5 UM05 — Joe Schmo
+	5 UM06 — Luna 2
+	5 UM09 — Where the Dragons Went
+	5 UM07 — The Morgue
+	5 UM20 — Red Sea Object
+	5 UM08 — The Missing Number
+	5 UM11 — The Clockwork Virus
+	5 UM12 — Read-Only Memory
+	5 UM13 — The Flesh that Hates
+	5 UM04 — Bigfoot
+	5 UM15 — A Message From Dad
+	5 UM16 — Obfuscation
+	5 UM17 — Zombie Virus
+	5 UM18 — Solve For Bear
+	5 UM19 — The Clockworks
+	5 UM10 — The Hawk
+	5 UW04 — MTF S-9 Valkyries
+	5 UW07 — Low-Entropy Being
+	5 UW09 — Industrial Revelation
+	5 UW08 — Murder Monster
+	5 CW07 — Experimental Jetpack
+	5 UW10 — Someone to watch over us
+	5 UB08 — Game Show of Death
+	5 UA04 — The Sculpture
+[common(10)]
+	5 CW01 — Half-Cat
+	5 CW02 — General-Beep
+	5 CW03 — The White Dog
+	5 CW05 — MTF E-6 Village Idiots
+	5 CW06 — Ethics Committee Employee
+	5 CW08 — MTF D-4 Minutemen
+	5 CW10 — Space Dog
+	5 CW13 — Duck Pond
+	5 CW15 — MTF Deployment
+	5 CU13 — D-Class Sentence
+	5 CW12 — Containment Protocol
+	5 CU06 — Humans Go Home
+	5 CU05 — Jaded Ring
+	5 CU04 — Season Opener
+	5 CU12 — Knowledge
+	5 CW14 — Combat Preparation
+	5 CU14 — The Hanged King's Tragedy
+	5 CB11 — MC&D Auction
+	5 CR02 — Scarlet Bride
+	5 CR12 — Super Ball
+	5 CG07 — Most of an Allosaurus
+	5 CG15 — Whacky Halloween Fun Masks
+	5 CW04 — Foundation Engineer
+	5 UW06 — Star-Eyed Child
+	5 CW11 — A Harmless Kitten
+	5 CW09 — MTF S-9 Valkyries
+	5 CU01 — Site Researcher
+	5 CA05 — The Coffee Machine
+	5 CA06 — The rock that makes you procrastinate

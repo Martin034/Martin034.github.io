@@ -1,0 +1,961 @@
+﻿[
+    {
+        "card_name": "RW01 \u2014 On-Site Nuclear Warhead",
+        "number": 16,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "65"
+    },
+    {
+        "card_name": "RU01 \u2014 [REDACTED]",
+        "number": 30,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "66"
+    },
+    {
+        "card_name": "RB01 \u2014 \u25cf\u25cf|\u25cf\u25cf\u25cf\u25cf\u25cf|\u25cf\u25cf|\u25cf",
+        "number": 32,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "67"
+    },
+    {
+        "card_name": "MR01 \u2014 The Scarlet King",
+        "number": 36,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "68"
+    },
+    {
+        "card_name": "CG07 \u2014 Most of an Allosaurus",
+        "number": 37,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "55"
+    },
+    {
+        "card_name": "CW07 \u2014 Experimental Jetpack",
+        "number": 7,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "58"
+    },
+    {
+        "card_name": "CU01 \u2014 Site Researcher",
+        "number": 23,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "63"
+    },
+    {
+        "card_name": "UB08 \u2014 Game Show of Death",
+        "number": 33,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "64"
+    },
+    {
+        "card_name": "CR02 \u2014 Scarlet Bride",
+        "number": 34,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "53"
+    },
+    {
+        "card_name": "CG15 \u2014 Whacky Halloween Fun Masks",
+        "number": 38,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "56"
+    },
+    {
+        "card_name": "UW04 \u2014 MTF S-9 Valkyries",
+        "number": 17,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "34"
+    },
+    {
+        "card_name": "CU04 \u2014 Season Opener",
+        "number": 24,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "48"
+    },
+    {
+        "card_name": "CB11 \u2014 MC&D Auction",
+        "number": 31,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "52"
+    },
+    {
+        "card_name": "CR12 \u2014 Super Ball",
+        "number": 35,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "54"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "UW07 \u2014 Low-Entropy Being",
+        "number": 19,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "37"
+    },
+    {
+        "card_name": "CU05 \u2014 Jaded Ring",
+        "number": 25,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "47"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "UW08 \u2014 Murder Monster",
+        "number": 20,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "41"
+    },
+    {
+        "card_name": "CU06 \u2014 Humans Go Home",
+        "number": 26,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "46"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "UW09 \u2014 Industrial Revelation",
+        "number": 21,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "39"
+    },
+    {
+        "card_name": "CU12 \u2014 Knowledge",
+        "number": 27,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "49"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "UW10 \u2014 Someone to watch over us",
+        "number": 22,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "62"
+    },
+    {
+        "card_name": "CU13 \u2014 D-Class Sentence",
+        "number": 28,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "44"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW01 \u2014 Half-Cat",
+        "number": 1,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "31"
+    },
+    {
+        "card_name": "CU14 \u2014 The Hanged King's Tragedy",
+        "number": 29,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "51"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW02 \u2014 General-Beep",
+        "number": 2,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "32"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW03 \u2014 The White Dog",
+        "number": 3,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "33"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW04 \u2014 Foundation Engineer",
+        "number": 4,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "57"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW05 \u2014 MTF E-6 Village Idiots",
+        "number": 5,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "35"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW06 \u2014 Ethics Committee Employee",
+        "number": 6,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "36"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW08 \u2014 MTF D-4 Minutemen",
+        "number": 8,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "38"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW09 \u2014 MTF S-9 Valkyries",
+        "number": 9,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "61"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW10 \u2014 Space Dog",
+        "number": 10,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "40"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW11 \u2014 A Harmless Kitten",
+        "number": 11,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "60"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW12 \u2014 Containment Protocol",
+        "number": 12,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "45"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW13 \u2014 Duck Pond",
+        "number": 13,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "42"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW14 \u2014 Combat Preparation",
+        "number": 14,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "50"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW15 \u2014 MTF Deployment",
+        "number": 15,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "43"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "UW06 \u2014 Star-Eyed Child",
+        "number": 18,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "59"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->gold",
+    {
+        "card_name": "RM01 \u2014 Cain",
+        "number": 40,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "10"
+    },
+    {
+        "card_name": "RM02 \u2014 Anantashesha",
+        "number": 41,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "11"
+    },
+    {
+        "card_name": "RM03 \u2014 Able",
+        "number": 42,
+        "shape": "transform double faced",
+        "set": "SCP",
+        "rotated": false,
+        "position": "12"
+    },
+    {
+        "card_name": "RM04 \u2014 THE DEER",
+        "number": 43,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "13"
+    },
+    {
+        "card_name": "RM05 \u2014 The Tickle Monster",
+        "number": 44,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "14"
+    },
+    {
+        "card_name": "UM01 \u2014 Inscribed Disc",
+        "number": 50,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "0"
+    },
+    {
+        "card_name": "UM02 \u2014 Plague Doctor",
+        "number": 51,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "1"
+    },
+    {
+        "card_name": "UM03 \u2014 Posessive Mask",
+        "number": 52,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "2"
+    },
+    {
+        "card_name": "UM04 \u2014 Bigfoot",
+        "number": 53,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "23"
+    },
+    {
+        "card_name": "UM05 \u2014 Joe Schmo",
+        "number": 54,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "4"
+    },
+    {
+        "card_name": "UM11 \u2014 The Clockwork Virus",
+        "number": 60,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "20"
+    },
+    {
+        "card_name": "UM12 \u2014 Read-Only Memory",
+        "number": 61,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "21"
+    },
+    {
+        "card_name": "UM13 \u2014 The Flesh that Hates",
+        "number": 62,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "22"
+    },
+    {
+        "card_name": "UM14 \u2014 Reluctant Dimension Hopper",
+        "number": 63,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "UM15 \u2014 A Message From Dad",
+        "number": 64,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "24"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "RM06 \u2014 The Shy Guy",
+        "number": 45,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "15"
+    },
+    {
+        "card_name": "RM09 \u2014 The Critic",
+        "number": 48,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "16"
+    },
+    {
+        "card_name": "RM07 \u2014 Hard to Destroy Reptile",
+        "number": 46,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "17"
+    },
+    {
+        "card_name": "RM10 \u2014 Sauelsuesor",
+        "number": 49,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "18"
+    },
+    {
+        "card_name": "RM08 \u2014 Lord Blackwood",
+        "number": 47,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "19"
+    },
+    {
+        "card_name": "UM06 \u2014 Luna 2",
+        "number": 55,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "5"
+    },
+    {
+        "card_name": "UM09 \u2014 Where the Dragons Went",
+        "number": 58,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "6"
+    },
+    {
+        "card_name": "UM07 \u2014 The Morgue",
+        "number": 56,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "7"
+    },
+    {
+        "card_name": "UM10 \u2014 The Hawk",
+        "number": 59,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "29"
+    },
+    {
+        "card_name": "UM08 \u2014 The Missing Number",
+        "number": 57,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "9"
+    },
+    {
+        "card_name": "UM16 \u2014 Obfuscation",
+        "number": 65,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "25"
+    },
+    {
+        "card_name": "UM19 \u2014 The Clockworks",
+        "number": 68,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "28"
+    },
+    {
+        "card_name": "UM17 \u2014 Zombie Virus",
+        "number": 66,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "26"
+    },
+    {
+        "card_name": "UM20 \u2014 Red Sea Object",
+        "number": 69,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "8"
+    },
+    {
+        "card_name": "UM18 \u2014 Solve For Bear",
+        "number": 67,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "27"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "MM01 \u2014 The Administrator",
+        "number": 39,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "30"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->colorless",
+    {
+        "card_name": "UA04 \u2014 The Sculpture",
+        "number": 72,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "70"
+    },
+    {
+        "card_name": "CA05 \u2014 The Coffee Machine",
+        "number": 70,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "69"
+    },
+    {
+        "card_name": "CA06 \u2014 The rock that makes you procrastinate",
+        "number": 71,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "73"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "RL01 \u2014 Site 19",
+        "number": 73,
+        "shape": "normal",
+        "set": "SCP",
+        "rotated": false,
+        "position": "71"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->token",
+    {
+        "card_name": "Prisoner",
+        "number": 1,
+        "shape": "token",
+        "set": "SCP",
+        "rotated": false,
+        "position": "74"
+    },
+    {
+        "card_name": "Amnestic",
+        "number": 2,
+        "shape": "token",
+        "set": "SCP",
+        "rotated": false,
+        "position": "75"
+    },
+    {
+        "card_name": "Secured/Contained",
+        "number": 3,
+        "shape": "token",
+        "set": "SCP",
+        "rotated": false,
+        "position": "72"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    }
+]
