@@ -1,6 +1,644 @@
 ﻿[CustomCards]
 	[
 		{
+			"name": "Windspren",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/0.png"
+			}
+		},
+		{
+			"name": "Gravitationspren",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/1.png"
+			}
+		},
+		{
+			"name": "Joyspren",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/2.png"
+			}
+		},
+		{
+			"name": "Bridge Sentence",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/3.png"
+			}
+		},
+		{
+			"name": "Concentrationspren",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/4.png"
+			}
+		},
+		{
+			"name": "Logicspren",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/5.png"
+			}
+		},
+		{
+			"name": "Voidspren",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/6.png"
+			}
+		},
+		{
+			"name": "To Kill",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Sorcery",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/7.png"
+			}
+		},
+		{
+			"name": "Flamespren",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/8.png"
+			}
+		},
+		{
+			"name": "Creationspren",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/9.png"
+			}
+		},
+		{
+			"name": "Lifespren",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/10.png"
+			}
+		},
+		{
+			"name": "Council of the Nine",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Crab Noble",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/11.png"
+			}
+		},
+		{
+			"name": "Bindspren",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/12.png"
+			}
+		},
+		{
+			"name": "Sylphrena, Wind Princess",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "Legendary Enchantment Creature — Incarnation Noble",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/13.png"
+			}
+		},
+		{
+			"name": "The Lesson",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}{B}",
+			"type": "Sorcery",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/14.png"
+			}
+		},
+		{
+			"name": "Thrilled Soldier",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/15.png"
+			}
+		},
+		{
+			"name": "Stormform Singer",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{G}",
+			"type": "Creature — Crab Warrior",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/16.png"
+			}
+		},
+		{
+			"name": "Renewed Radiant",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}",
+			"type": "Creature — Human Knight",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/17.png"
+			}
+		},
+		{
+			"name": "Skybreaker Acolyte",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Creature — Human Knight",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/18.png"
+			}
+		},
+		{
+			"name": "Venli, Rhythmic Scholar",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Legendary Creature — Crab Advisor",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/19.png"
+			}
+		},
+		{
+			"name": "Fused Caller",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{G}",
+			"type": "Enchantment Creature — Crab Shaman",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/20.png"
+			}
+		},
+		{
+			"name": "Radiant Leader",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{W}",
+			"type": "Creature — Human Knight",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/21.png"
+			}
+		},
+		{
+			"name": "Chiri-Chiri, Small Larkin",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Legendary Creature — Crab Beast",
+			"collector_number": "30",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://martin034.github.io/sets/SLA-files/img/22_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/22_front.png"
+			}
+		},
+		{
+			"name": "The Rhythm of War",
+			"rarity": "rare",
+			"mana_cost": "{U}{R}",
+			"type": "Legendary Sorcery — Rhythm",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/23.png"
+			}
+		},
+		{
+			"name": "The Stormfather",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Legendary Enchantment Creature — Incarnation God",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/24.png"
+			}
+		},
+		{
+			"name": "Nahel Bond",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "Enchantment",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/25.png"
+			}
+		},
+		{
+			"name": "Kharbaranth Scourge",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Creature — Human Rogue",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/26.png"
+			}
+		},
+		{
+			"name": "Voidspren",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/27.png"
+			}
+		},
+		{
+			"name": "Resurrected Thunderclast",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{G}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/28.png"
+			}
+		},
+		{
+			"name": "Nightwatcher's Boon",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Instant",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/29.png"
+			}
+		},
+		{
+			"name": "Mandra",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}",
+			"type": "Enchantment Creature — Incarnation",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/30.png"
+			}
+		},
+		{
+			"name": "The Unmade's Gift",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{G}",
+			"type": "Enchantment",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/31.png"
+			}
+		},
+		{
+			"name": "The Heart of Urithiru",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{U}",
+			"type": "Legendary Enchantment Artifact",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/32.png"
+			}
+		},
+		{
+			"name": "Rhythm of Curiosity",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Sorcery — Rhythm",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/33.png"
+			}
+		},
+		{
+			"name": "Bridge Four",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Creature — Human Knight",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/34.png"
+			}
+		},
+		{
+			"name": "Low-Nahn Soldier",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "4",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://martin034.github.io/sets/SLA-files/img/35_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/35_front.png"
+			}
+		},
+		{
+			"name": "Shallan, Aspiring Thief",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Legendary Creature — Human Rogue",
+			"collector_number": "48",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://martin034.github.io/sets/SLA-files/img/36_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/36_front.png"
+			}
+		},
+		{
+			"name": "Kaladin, the Wretch",
+			"rarity": "mythic",
+			"mana_cost": "{2}",
+			"type": "Legendary Creature — Human",
+			"collector_number": "1",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://martin034.github.io/sets/SLA-files/img/37_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/37_front.png"
+			}
+		},
+		{
+			"name": "Surge of Adhesion",
+			"rarity": "rare",
+			"mana_cost": "{5}{W}",
+			"type": "Legendary Enchantment",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/38.png"
+			}
+		},
+		{
+			"name": "Surge of Tension",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Legendary Enchantment",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/39.png"
+			}
+		},
+		{
+			"name": "Surge of Gravitation",
+			"rarity": "rare",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Legendary Enchantment",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/40.png"
+			}
+		},
+		{
+			"name": "Surge of Illumination",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Legendary Enchantment",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/41.png"
+			}
+		},
+		{
+			"name": "Surge of Transportation",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Legendary Enchantment",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/42.png"
+			}
+		},
+		{
+			"name": "Odium's Influence",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Legendary Enchantment",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/43.png"
+			}
+		},
+		{
+			"name": "Surge of Cohesion",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Legendary Enchantment",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/44.png"
+			}
+		},
+		{
+			"name": "Surge of Progression",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Legendary Enchantment",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/45.png"
+			}
+		},
+		{
+			"name": "Bondsmith's Ideals",
+			"rarity": "mythic",
+			"mana_cost": "{W}{U}{B}{R}{G}",
+			"type": "Enchantment — Class",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/46.png"
+			}
+		},
+		{
+			"name": "Surge of Division",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Legendary Enchantment",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/47.png"
+			}
+		},
+		{
+			"name": "Dustbringer's Ideals",
+			"rarity": "rare",
+			"mana_cost": "{R}{W}{B}",
+			"type": "Enchantment — Class",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/48.png"
+			}
+		},
+		{
+			"name": "Edgedancer's Ideals",
+			"rarity": "rare",
+			"mana_cost": "{G}{U}{R}",
+			"type": "Enchantment — Class",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/49.png"
+			}
+		},
+		{
+			"name": "Elsecaller's Ideals",
+			"rarity": "rare",
+			"mana_cost": "{B}{G}{U}",
+			"type": "Enchantment — Class",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/50.png"
+			}
+		},
+		{
+			"name": "Lightweaver's Ideals",
+			"rarity": "rare",
+			"mana_cost": "{U}{B}{R}",
+			"type": "Enchantment — Class",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/51.png"
+			}
+		},
+		{
+			"name": "Odium's Champion",
+			"rarity": "rare",
+			"mana_cost": "{B}{R}{G}",
+			"type": "Enchantment — Class",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/52.png"
+			}
+		},
+		{
+			"name": "Skybreaker's Ideals",
+			"rarity": "rare",
+			"mana_cost": "{W}{U}{B}",
+			"type": "Enchantment — Class",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/53.png"
+			}
+		},
+		{
+			"name": "Stoneward's Ideals",
+			"rarity": "rare",
+			"mana_cost": "{W}{B}{G}",
+			"type": "Enchantment — Class",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/54.png"
+			}
+		},
+		{
+			"name": "Truthwatcher's Ideals",
+			"rarity": "rare",
+			"mana_cost": "{G}{W}{U}",
+			"type": "Enchantment — Class",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/55.png"
+			}
+		},
+		{
+			"name": "Willshaper's Ideals",
+			"rarity": "rare",
+			"mana_cost": "{R}{G}{W}",
+			"type": "Enchantment — Class",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/56.png"
+			}
+		},
+		{
+			"name": "Windrunner's Ideals",
+			"rarity": "rare",
+			"mana_cost": "{U}{R}{W}",
+			"type": "Enchantment — Class",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/57.png"
+			}
+		},
+		{
+			"name": "Surge of Transformation",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Legendary Enchantment",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/58.png"
+			}
+		},
+		{
+			"name": "Surge of Abrasion",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Legendary Enchantment",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/59.png"
+			}
+		},
+		{
+			"name": "The Sunmaker Gambit",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Sorcery",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://martin034.github.io/sets/SLA-files/img/60.png"
+			}
+		},
+		{
 			"name": "Wit, Worldsinger",
 			"rarity": "mythic",
 			"mana_cost": "{U}{B}{R}{G}",
@@ -13,6 +651,67 @@
 	]
 
 [rare(1)]
+	5 The Rhythm of War
+	5 The Stormfather
+	5 Shallan, Aspiring Thief
+	5 Kaladin, the Wretch
+	5 Surge of Adhesion
+	5 Surge of Tension
+	5 Surge of Gravitation
+	5 Surge of Illumination
+	5 Surge of Transportation
+	5 Odium's Influence
+	5 Surge of Cohesion
+	5 Surge of Progression
+	5 Bondsmith's Ideals
+	5 Surge of Division
+	5 Dustbringer's Ideals
+	5 Edgedancer's Ideals
+	5 Elsecaller's Ideals
+	5 Lightweaver's Ideals
+	5 Odium's Champion
+	5 Skybreaker's Ideals
+	5 Stoneward's Ideals
+	5 Truthwatcher's Ideals
+	5 Willshaper's Ideals
+	5 Windrunner's Ideals
+	5 Surge of Transformation
+	5 Surge of Abrasion
 	5 Wit, Worldsinger
 [uncommon(3)]
+	5 Sylphrena, Wind Princess
+	5 The Lesson
+	5 Thrilled Soldier
+	5 Stormform Singer
+	5 Renewed Radiant
+	5 Skybreaker Acolyte
+	5 Venli, Rhythmic Scholar
+	5 Fused Caller
+	5 Radiant Leader
+	5 Chiri-Chiri, Small Larkin
+	5 Nahel Bond
+	5 Kharbaranth Scourge
+	5 Voidspren
+	5 Resurrected Thunderclast
+	5 Nightwatcher's Boon
+	5 Mandra
+	5 The Unmade's Gift
+	5 The Heart of Urithiru
+	5 Rhythm of Curiosity
+	5 Bridge Four
+	5 The Sunmaker Gambit
 [common(10)]
+	5 Windspren
+	5 Gravitationspren
+	5 Joyspren
+	5 Bridge Sentence
+	5 Concentrationspren
+	5 Logicspren
+	5 Voidspren
+	5 To Kill
+	5 Flamespren
+	5 Creationspren
+	5 Lifespren
+	5 Council of the Nine
+	5 Bindspren
+	5 Low-Nahn Soldier

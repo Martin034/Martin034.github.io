@@ -1,4 +1,71 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+Windspren added.
+Gravitationspren added.
+Joyspren added.
+Bridge Sentence added.
+Concentrationspren added.
+Logicspren added.
+Voidspren added.
+To Kill added.
+Flamespren added.
+Creationspren added.
+Lifespren added.
+Council of the Nine added.
+Bindspren added.
+Sylphrena, Wind Princess added.
+The Lesson added.
+Thrilled Soldier added.
+Stormform Singer added.
+Renewed Radiant added.
+Skybreaker Acolyte added.
+Venli, Rhythmic Scholar added.
+Fused Caller added.
+Radiant Leader added.
+Chiri-Chiri, Small Larkin added.
+The Rhythm of War added.
+The Stormfather added.
+Nahel Bond added.
+Kharbaranth Scourge added.
+Voidspren added.
+Resurrected Thunderclast added.
+Nightwatcher's Boon added.
+Mandra added.
+The Unmade's Gift added.
+The Heart of Urithiru added.
+Rhythm of Curiosity added.
+Bridge Four added.
+Low-Nahn Soldier added.
+Shallan, Aspiring Thief added.
+Kaladin, the Wretch added.
+Surge of Adhesion added.
+Surge of Tension added.
+Surge of Gravitation added.
+Surge of Illumination added.
+Surge of Transportation added.
+Odium's Influence added.
+Surge of Cohesion added.
+Surge of Progression added.
+Bondsmith's Ideals added.
+Surge of Division added.
+Dustbringer's Ideals added.
+Edgedancer's Ideals added.
+Elsecaller's Ideals added.
+Lightweaver's Ideals added.
+Odium's Champion added.
+Skybreaker's Ideals added.
+Stoneward's Ideals added.
+Truthwatcher's Ideals added.
+Willshaper's Ideals added.
+Windrunner's Ideals added.
+Surge of Transformation added.
+Surge of Abrasion added.
+The Sunmaker Gambit added.
+
+
+
+VERSION 2 CHANGELOG
 ====================
 
 Wit, Worldsinger added.
