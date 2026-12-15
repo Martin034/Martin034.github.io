@@ -1,4 +1,72 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Wit, Worldsinger added.
+
+Windspren removed.
+Gravitationspren removed.
+Joyspren removed.
+Bridge Sentence removed.
+Concentrationspren removed.
+Logicspren removed.
+Voidspren removed.
+To Kill removed.
+Flamespren removed.
+Creationspren removed.
+Lifespren removed.
+Council of the Nine removed.
+Bindspren removed.
+Sylphrena, Wind Princess removed.
+The Lesson removed.
+Thrilled Soldier removed.
+Stormform Singer removed.
+Renewed Radiant removed.
+Skybreaker Acolyte removed.
+Venli, Rhythmic Scholar removed.
+Fused Caller removed.
+Radiant Leader removed.
+Chiri-Chiri, Small Larkin removed.
+The Rhythm of War removed.
+The Stormfather removed.
+Nahel Bond removed.
+Kharbaranth Scourge removed.
+Voidspren removed.
+Resurrected Thunderclast removed.
+Nightwatcher's Boon removed.
+Mandra removed.
+The Unmade's Gift removed.
+The Heart of Urithiru removed.
+Rhythm of Curiosity removed.
+Bridge Four removed.
+Low-Nahn Soldier removed.
+Shallan, Aspiring Thief removed.
+Kaladin, the Wretch removed.
+Surge of Adhesion removed.
+Surge of Tension removed.
+Surge of Gravitation removed.
+Surge of Illumination removed.
+Surge of Transportation removed.
+Odium's Influence removed.
+Surge of Cohesion removed.
+Surge of Progression removed.
+Bondsmith's Ideals removed.
+Surge of Division removed.
+Dustbringer's Ideals removed.
+Edgedancer's Ideals removed.
+Elsecaller's Ideals removed.
+Lightweaver's Ideals removed.
+Odium's Champion removed.
+Skybreaker's Ideals removed.
+Stoneward's Ideals removed.
+Truthwatcher's Ideals removed.
+Willshaper's Ideals removed.
+Windrunner's Ideals removed.
+Surge of Transformation removed.
+Surge of Abrasion removed.
+The Sunmaker Gambit removed.
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.
