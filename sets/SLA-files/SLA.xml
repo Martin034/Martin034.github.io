@@ -5,7 +5,7 @@
 			<name>SLA</name>
 			<longname></longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-15</releasedate>
+			<releasedate>2026-12-17</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -14,7 +14,7 @@
 			<text>Bestow {3}{W} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 Flying
 Enchanted creature gets +1/+1 and has flying.</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/0.png" num="8">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/0.png" num="18">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -33,7 +33,7 @@ Enchanted creature gets +1/+1 and has flying.</text>
 			<text>Bestow {4}{B} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 Lifelink
 Enchanted creature gets +2/+2 and has lifelink.</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/1.png" num="14">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/1.png" num="25">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -52,7 +52,7 @@ Enchanted creature gets +2/+2 and has lifelink.</text>
 			<text>Bestow {2}{W} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 Vigilance
 Enchanted creature gets +1/+1 and has vigilance</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/2.png" num="3">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/2.png" num="9">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -70,7 +70,7 @@ Enchanted creature gets +1/+1 and has vigilance</text>
 			<name>Bridge Sentence</name>
 			<text>Enchant creature
 Enchanted creature can&apos;t attack and must block each combat if able.</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/3.png" num="2">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/3.png" num="7">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -88,7 +88,7 @@ Enchanted creature can&apos;t attack and must block each combat if able.</text>
 			<text>Bestow {2}{U} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 Ward {2}
 Enchanted creature gets +1/+1 and has Ward {2}</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/4.png" num="9">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/4.png" num="20">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -107,7 +107,7 @@ Enchanted creature gets +1/+1 and has Ward {2}</text>
 			<text>Bestow {3}{U} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 Whenever this creature deals combat damage to a player, draw a card.
 Enchanted creature gets +2/+2 and has &quot;Whenever this creature deals combat damage to a player, draw a card.&quot;</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/5.png" num="10">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/5.png" num="21">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -126,7 +126,7 @@ Enchanted creature gets +2/+2 and has &quot;Whenever this creature deals combat 
 			<text>Bestow {2}{B} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 Deathtouch
 Enchanted creature gets +1/+1 and has deathtouch.</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/6.png" num="18">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/6.png" num="29">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -144,7 +144,7 @@ Enchanted creature gets +1/+1 and has deathtouch.</text>
 			<name>To Kill</name>
 			<text>As an additional cost to cast this spell, sacrifice an enchantment or creature or pay {E}{E}.
 Destroy target creature.</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/7.png" num="17">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/7.png" num="28">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -162,7 +162,7 @@ Destroy target creature.</text>
 			<text>Bestow {2}{R} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 First strike
 Enchanted creature gets +1/+1 and has first strike.</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/8.png" num="20">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/8.png" num="31">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -181,7 +181,7 @@ Enchanted creature gets +1/+1 and has first strike.</text>
 			<text>Bestow {2}{R} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 As long as you&apos;ve cast a noncreature spell this turn, this creature gets +1/+1.
 Enchanted creature gets +2/+1 and has &quot;As long as you&apos;ve cast a noncreature spell this turn, this creature gets +1/+1.&quot;</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/9.png" num="19">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/9.png" num="30">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -200,7 +200,7 @@ Enchanted creature gets +2/+1 and has &quot;As long as you&apos;ve cast a noncre
 			<text>Bestow {1}{G} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 {T}: Add {C}. Activate only if this is a creature.
 Enchanted creature gets +1/+1 and has &quot;{T}: Add {C}.&quot;</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/10.png" num="25">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/10.png" num="36">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -218,7 +218,7 @@ Enchanted creature gets +1/+1 and has &quot;{T}: Add {C}.&quot;</text>
 			<name>Council of the Nine</name>
 			<text>When this creature enters, for each creature named Council of the Nine you control, put a +1/+1 counter on target creature and you get {E}.
 A deck can have up to nine cards named Council of the Nine.</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/11.png" num="24">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/11.png" num="35">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -237,7 +237,7 @@ A deck can have up to nine cards named Council of the Nine.</text>
 			<text>Bestow {2}{G} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 Trample
 Enchanted creature gets +2/+2 and has trample.</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/12.png" num="23">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/12.png" num="34">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -256,7 +256,7 @@ Enchanted creature gets +2/+2 and has trample.</text>
 			<text>Bestow {4}{W}{U} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
 Flying, vigilance
 Enchanted creature gets +2/+2 and has flying, vigilance and ward {3}.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/13.png" num="54">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/13.png" num="65">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -274,7 +274,7 @@ Enchanted creature gets +2/+2 and has flying, vigilance and ward {3}.</text>
 			<name>The Lesson</name>
 			<text>Soulcast (As you cast this spell, you may sacrifice a permanent. If you do, reduce this spell&apos;s cost by that permanent&apos;s. Colored costs only reduce colored costs.)
 Draw three cards. If a creature was sacrificed when casting this spell, each opponent loses life equal to its mana value.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/14.png" num="37">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/14.png" num="48">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -291,7 +291,7 @@ Draw three cards. If a creature was sacrificed when casting this spell, each opp
 			<name>Thrilled Soldier</name>
 			<text>Menace
 Surgebinding — As long as an enchantment entered under your control this turn, this creature gets +2/+2 and has trample.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/15.png" num="55">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/15.png" num="66">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -309,7 +309,7 @@ Surgebinding — As long as an enchantment entered under your control this turn,
 			<name>Stormform Singer</name>
 			<text>When this creature enters, you get {E}{E} (two energy counters).
 {E}: Target creature gets +1/+1 until end of turn. Activate only as a sorcery.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/16.png" num="53">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/16.png" num="64">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -328,7 +328,7 @@ Surgebinding — As long as an enchantment entered under your control this turn,
 			<text>Energize 1 (When this creature deals combat damage to a player, you get {E}.)
 As long as this creature has one or more +1/+1 counters on it, it has vigilance. 
 {E}{E}: Put a +1/+1 counter on target creature.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/17.png" num="44">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/17.png" num="55">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -345,8 +345,8 @@ As long as this creature has one or more +1/+1 counters on it, it has vigilance.
 		<card>
 			<name>Skybreaker Acolyte</name>
 			<text>Flying
-Surgebinding — {T}: Exile target nonland permanent, then return it to the battlefield under its owner&apos;s control at the beginning of the next upkeep. Activate only if an enchantment you control entered this turn.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/18.png" num="49">SLA</set>
+Surgebinding — {T}: Exile target nonland permanent, then return it to the battlefield under its owner&apos;s control at the beginning of your next upkeep. Activate only if an enchantment entered under your control this turn.</text>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/18.png" num="60">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -364,7 +364,7 @@ Surgebinding — {T}: Exile target nonland permanent, then return it to the batt
 			<name>Venli, Rhythmic Scholar</name>
 			<text>Rhythm spells you cast cost {1} less.
 Whenever one or more instant and sorcery cards are put into exile from your graveyard, scry X and Venli gets +X/+X until end of turn, where X is the number of cards put into exile this way.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/19.png" num="58">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/19.png" num="69">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -382,7 +382,7 @@ Whenever one or more instant and sorcery cards are put into exile from your grav
 			<name>Fused Caller</name>
 			<text>When this creature enters, you may mill three cards. 
 Sacrifice this creature: Return a creature card from your graveyard to your hand.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/20.png" num="34">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/20.png" num="45">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -401,7 +401,7 @@ Sacrifice this creature: Return a creature card from your graveyard to your hand
 			<text>Haste
 {2}{R}{W}, {T}: Create a 1/1 white Knight creature token.
 Sacrifice this creature: Target Knight you control gains indestructible until end of turn.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/21.png" num="43">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/21.png" num="54">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -422,7 +422,7 @@ Flying
 {T}, {E}{E}: Draw a card and add one mana of any color.
 ---
 (Back): Chiri-Chiri, Ancient Guardian</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/22_front.png" num="30a">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/22_front.png" num="41a">SLA</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -444,7 +444,7 @@ Flying
 {T}, {E}{E}: Draw two cards, then put a card from your hand on top of your library and add two mana of any one color.
 ---
 (Front): Chiri-Chiri, Small Larkin</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/22_back.png" num="30b">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/22_back.png" num="41b">SLA</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -463,7 +463,7 @@ Flying
 			<name>The Rhythm of War</name>
 			<text>Beat (As you cast this spell, you may exile any number of Rhythms from your graveyard and copy this spell for each. You may choose new targets for the copies.)
 Untap target legendary creature. It deals damage equal to its power to target creature. If a creature is destroyed this way, exile it.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/23.png" num="47">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/23.png" num="58">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -483,7 +483,7 @@ Flying
 At the start of your turn, you get {E} (an energy counter) for each basic land you control.
 Pay 20 {E}: The next spell you cast this turn has storm. Activate only as a sorcery.
 Enchanted creature is all colors, gets +4/+4, and has indestructible.</text>
-			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/24.png" num="52">SLA</set>
+			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/24.png" num="63">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -501,8 +501,8 @@ Enchanted creature is all colors, gets +4/+4, and has indestructible.</text>
 			<name>Nahel Bond</name>
 			<text>Whenever a creature you control transforms, draw a card.
 Oath abilities of creatures you control cost {3} less to activate.
-Surgebinding — As long as an enchantment entered the battlefield under your control this turn, transformed creatures you control get +1/+1.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/25.png" num="40">SLA</set>
+Surgebinding — As long as another enchantment entered under your control this turn, transformed creatures you control get +1/+1.</text>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/25.png" num="51">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -519,7 +519,7 @@ Surgebinding — As long as an enchantment entered the battlefield under your co
 			<name>Kharbaranth Scourge</name>
 			<text>Menace
 When this creature dies during your turn, scry 3, then draw a card and target opponent loses 3 life.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/26.png" num="36">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/26.png" num="47">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -538,7 +538,7 @@ When this creature dies during your turn, scry 3, then draw a card and target op
 			<text>Menace
 {BR}, {T}: This creature loses this ability and becomes an Aura enchantment with enchant creature. Attach it to target creature. You may pay {BR} To end this effect.
 Enchanted creature gets +2/+2 and has deathtouch.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/27.png" num="59">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/27.png" num="70">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -557,7 +557,7 @@ Enchanted creature gets +2/+2 and has deathtouch.</text>
 			<text>Energize 2 (When this creature deals combat damage to a player, you get two {E}.)
 Trample
 Whenever you pay or lose one or more {E}, this creature gets +1/+1 until end of turn.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/28.png" num="45">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/28.png" num="56">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -574,7 +574,7 @@ Whenever you pay or lose one or more {E}, this creature gets +1/+1 until end of 
 		<card>
 			<name>Nightwatcher&apos;s Boon</name>
 			<text>Choose a creature you control. You gain X life and get X {E} (energy counters), where X is its power. Then, put a +1/+1 counter on it and it gains hexproof until end of turn.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/29.png" num="41">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/29.png" num="52">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -592,7 +592,7 @@ Whenever you pay or lose one or more {E}, this creature gets +1/+1 until end of 
 			<text>Flying
 When this creature enters, target creature an opponent controls gets -1/-1until end of turn.
 Whenever another enchantment you control enters, return this creature to its owner&apos;s hand.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/30.png" num="39">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/30.png" num="50">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -610,7 +610,7 @@ Whenever another enchantment you control enters, return this creature to its own
 			<name>The Unmade&apos;s Gift</name>
 			<text>Whenever one or more creature cards leave your graveyard, create a 1/1 black Incarnation creature token.
 Whenever a creature you control dies, you may pay {BG}. If you do, mill two cards.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/31.png" num="57">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/31.png" num="68">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -627,7 +627,7 @@ Whenever a creature you control dies, you may pay {BG}. If you do, mill two card
 			<name>The Heart of Urithiru</name>
 			<text>Landfall — Whenever a land you control enters, you get {E} (an energy counter).
 {E}{E}: Until end of turn, lands you control have &quot;{T}: Add one mana of any color&quot;. You may play an additional land this turn. Activate only once each turn.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/32.png" num="35">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/32.png" num="46">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -644,7 +644,7 @@ Whenever a creature you control dies, you may pay {BG}. If you do, mill two card
 			<name>Rhythm of Curiosity</name>
 			<text>Beat (As you cast this spell, you may exile any number of Rhythms from your graveyard and copy this spell for each. You may choose new targets for the copies.)
 Scry 3, then you may reveal the top card of your library. If it&apos;s a Rhythm, draw a card.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/33.png" num="46">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/33.png" num="57">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -662,7 +662,7 @@ Scry 3, then you may reveal the top card of your library. If it&apos;s a Rhythm,
 			<text>Haste
 Other knights you control get +1/+1 and have haste.
 Whenever the second nontoken creature you control enters each turn, create a 1/1 white Knight creature token.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/34.png" num="29">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/34.png" num="40">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -678,11 +678,11 @@ Whenever the second nontoken creature you control enters each turn, create a 1/1
 		</card>
 		<card>
 			<name>Low-Nahn Soldier</name>
-			<text>Oath {2}{W} ({2}{W}, {T}: Transform this creature. If it is enchanted, it doesn&apos;t tap.)
+			<text>Oath {1}{W} ({1}{W}, {T}: Transform this creature. If it is enchanted, it doesn&apos;t tap.)
 Vigilance
 ---
 (Back): Windrunner Apprentice</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/35_front.png" num="4a">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/35_front.png" num="11a">SLA</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -702,7 +702,7 @@ Vigilance
 			<text>Vigilance, flying
 ---
 (Front): Low-Nahn Soldier</text>
-			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/35_back.png" num="4b">SLA</set>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/35_back.png" num="11b">SLA</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -723,7 +723,7 @@ Vigilance
 {T}: Gain control of target artifact until end of turn. Untap it. It gains haste.
 ---
 (Back): The One who is Three</text>
-			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/36_front.png" num="48a">SLA</set>
+			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/36_front.png" num="59a">SLA</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -747,7 +747,7 @@ Vigilance
 • Radiant — That permanent gains indestructible and vigilance until end of turn.
 ---
 (Front): Shallan, Aspiring Thief</text>
-			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/36_back.png" num="48b">SLA</set>
+			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/36_back.png" num="59b">SLA</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -768,7 +768,7 @@ Vigilance
 Kaladin must block each combat if able.
 ---
 (Back): Kaladin, Windrunner Leader</text>
-			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/37_front.png" num="1a">SLA</set>
+			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/37_front.png" num="4a">SLA</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -790,7 +790,7 @@ When this creature attacks, each other creature with flying you control gets +1/
 {E}{E}: Target creature you control has indestructible until end of turn.
 ---
 (Front): Kaladin, the Wretch</text>
-			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/37_back.png" num="1b">SLA</set>
+			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/37_back.png" num="4b">SLA</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -809,7 +809,7 @@ When this creature attacks, each other creature with flying you control gets +1/
 			<name>Surge of Adhesion</name>
 			<text>Creatures you control get +1/+1 for each color among creatures you control.
 At the beginning of each combat, creatures you control gain first strike until end of turn if a creature you control has first strike. The same is true for flying, deathtouch, double strike, haste, hexproof, indestructible, lifelink, menace, reach, trample, and vigilance.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/38.png" num="5">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/38.png" num="13">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -827,7 +827,7 @@ At the beginning of each combat, creatures you control gain first strike until e
 			<text>Creatures you control have vigilance.
 Blocking creatures opponents control have -0/-2.
 At the beginning of combat on your turn, put a +1/+1 counter on target creature you control.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/39.png" num="7">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/39.png" num="15">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -844,7 +844,7 @@ At the beginning of combat on your turn, put a +1/+1 counter on target creature 
 			<name>Surge of Gravitation</name>
 			<text>Creatures you control have flying.
 Whenever a creature you control becomes the target of a spell or ability an opponent controls, you may choose another creature you control. If you do, that spell or ability targets the chosen creature instead.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/40.png" num="12">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/40.png" num="23">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -861,7 +861,7 @@ Whenever a creature you control becomes the target of a spell or ability an oppo
 			<name>Surge of Illumination</name>
 			<text>Whenever a creature you control deals combat damage to a player, scry 1.
 At the beginning of combat on your turn, you may create a 3/3 blue illusion creature token with defender.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/41.png" num="13">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/41.png" num="24">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -878,7 +878,7 @@ At the beginning of combat on your turn, you may create a 3/3 blue illusion crea
 			<name>Surge of Transportation</name>
 			<text>Once during each of your turns, you may play a land card or cast a creature spell from your graveyard.
 Whenever a permanent enters the battlefield under your control from your graveyard, put a +1/+1 counter on target creature you control.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/42.png" num="27">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/42.png" num="38">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -895,7 +895,7 @@ Whenever a permanent enters the battlefield under your control from your graveya
 			<name>Odium&apos;s Influence</name>
 			<text>At the beginning of your upkeep, exile the top card of your library. Until the end of your turn, you may play that card.
 Whenever you cast a spell from exile, Odium&apos;s Influence deals 1 damage to each opponent.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/43.png" num="21">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/43.png" num="32">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -912,7 +912,7 @@ Whenever you cast a spell from exile, Odium&apos;s Influence deals 1 damage to e
 			<name>Surge of Cohesion</name>
 			<text>Creatures you control get +1/+1 as long as you control three or more creatures.
 At the beginning of each player&apos;s combat step, create a 1/1 white Knight creature token.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/44.png" num="6">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/44.png" num="14">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -929,7 +929,7 @@ At the beginning of each player&apos;s combat step, create a 1/1 white Knight cr
 			<name>Surge of Progression</name>
 			<text>You may play an additional land on each of your turns.
 Landfall — Whenever a land you control enters, put two +1/+1 counters on target creature.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/45.png" num="26">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/45.png" num="37">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -950,7 +950,7 @@ When this Class enters, for each color, create a 1/1 Incarnation creature token 
 Creatures you control have +1/+1 for each of their colors.
 {5}: Level 3
 At the beginning of your upkeep, for each color among creatures you control, choose a creature you control. Put a +1/+1 counter on it and you may draw a card.</text>
-			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/46.png" num="28">SLA</set>
+			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/46.png" num="39">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -965,8 +965,8 @@ At the beginning of your upkeep, for each color among creatures you control, cho
 		</card>
 		<card>
 			<name>Surge of Division</name>
-			<text>Surgebinding — At the beginning of your end step, if an enchantment you control entered this turn, each opponent loses X life, where X is the total mana value of enchantments you control.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/47.png" num="15">SLA</set>
+			<text>Surgebinding — At the beginning of your end step, if another enchantment entered under your control this turn, each opponent loses X life, where X is the number of enchantments you control.</text>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/47.png" num="26">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -987,7 +987,7 @@ When a creature you don&apos;t control dies or is exiled, this enchantment deals
 Creatures you control have haste as long as a creature has died that turn.
 {3}{W}{B} Level 3
 When this class becomes level 3, exile each creature opponents control.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/48.png" num="31">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/48.png" num="42">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1008,7 +1008,7 @@ The first creature that you play each turn has haste.
 When this class becomes level 2, it deals 3 damage to target opponent and you gain 3 life.
 {3}{U}: Level 3
 You may look at the top card of your library at any time. You may play creatures from the top of your library.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/49.png" num="32">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/49.png" num="43">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1029,7 +1029,7 @@ At the beginning of your upkeep, mill two cards, then draw a card.
 Whenever you sacrifice a creature or cast a spell from your graveyard, put a +1/+1 counter on target creature.
 {4}{U}{B}: Level 3
 You may cast creature spells from your graveyard. If you cast a spell this way, it has soulcast and enters with a finality counter on it.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/50.png" num="33">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/50.png" num="44">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1050,7 +1050,7 @@ When this class enters, surveil 2, then draw two cards.
 Whenever you attack, you may draw a card. If you do, discard a card.
 {1}{B}{R}: Level 3
 When this class becomes level 3, create a token that&apos;s a copy of target creature except its not legendary and its an illusion in addition to its other types.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/51.png" num="38">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/51.png" num="49">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1073,7 +1073,7 @@ Whenever a creature you don&apos;t control dies, you get {E}.
 {E}{E}{E}{E}{E}: Exile each creature with power 3 or less.
 {2}{R}: Level 3
 Creatures you control have Energize 1 (When this creature deals combat damage to a player, you get {E}.)</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/52.png" num="42">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/52.png" num="53">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1094,7 +1094,7 @@ Spells each player casts cost {1} more for each spell they have cast that turn.
 Creatures your opponents control enter tapped.
 {2}{W}{B}: Level 3
 Creatures can&apos;t attack you unless their controller pays {2} for each creature they control that&apos;s attacking you.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/53.png" num="50">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/53.png" num="61">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1115,7 +1115,7 @@ At the beginning of combat on your turn, put a +1/+1 counter on up to two target
 Whenever you attack, target attacking creature gets trample and hexproof until end of turn.
 {2}{B}: Level 3
 At the beginning of your end step, if you control a creature with power 4 or greater, you gain 3 life and target opponent loses 3 life.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/54.png" num="51">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/54.png" num="62">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1136,7 +1136,7 @@ You may look at the top card of your library any time.
 Tap a creature you control: Reveal the top card of your library. If it is a land, add two mana of any one color. If it is a creature, put a +1/+1 counter on target creature you control. Otherwise, draw a card. Activate only once per turn.
 {1}{G}: Level 3
 During your upkeep, scry 5.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/55.png" num="56">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/55.png" num="67">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1157,7 +1157,7 @@ Whenever a creature you control enters, put a +1/+1 counter on it.
 Whenever a creature you control enters, you may have it fight target creature. (Each deals damage equal to its power to the other.)
 {2}{R}{W}: Level 3
 When this Class becomes level 3, return target creature card from your graveyard to the battlefield.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/56.png" num="60">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/56.png" num="71">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1178,7 +1178,7 @@ When this class enters, create two 1/1 white Knight creature tokens with flying.
 Creatures you control with flying get +1/+1.
 {1}{U}{R}: Level 3
 At the beginning of your upkeep, draw a card, then put a +1/+1 counter on up to one target creature.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/57.png" num="61">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/57.png" num="72">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1195,7 +1195,7 @@ At the beginning of your upkeep, draw a card, then put a +1/+1 counter on up to 
 			<name>Surge of Transformation</name>
 			<text>Spells you cast have Soulcast (As you cast them, you may sacrifice a permanent. If you do, reduce their cost by that permanent&apos;s. Colored costs only reduce colored costs.)
 Whenever you sacrifice a permanent, you may draw a card and discard a card.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/58.png" num="16">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/58.png" num="27">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1212,7 +1212,7 @@ Whenever you sacrifice a permanent, you may draw a card and discard a card.</tex
 			<name>Surge of Abrasion</name>
 			<text>Creatures you control have haste.
 Whenever a creature you control deals combat damage to an opponent, Surge of Abrasion deals 2 damage to that opponent.</text>
-			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/59.png" num="22">SLA</set>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/59.png" num="33">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1228,7 +1228,7 @@ Whenever a creature you control deals combat damage to an opponent, Surge of Abr
 		<card>
 			<name>The Sunmaker Gambit</name>
 			<text>Target opponent creates a 4/4 blue and red Incarnation God creature token. Draw two cards.</text>
-			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/60.png" num="11">SLA</set>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/60.png" num="22">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1246,7 +1246,7 @@ Whenever a creature you control deals combat damage to an opponent, Surge of Abr
 			<text>[+1]: Draw two cards, then discard two cards unless you discard a historic card. (Artifacts, legendaries, and Sagas are historic.)
 [-2]: The next saga spell you cast this turn can be cast without paying its mana cost.
 [-7]: Wit deals 16 damage spread as you choose among any number of creatures. Those creatures lose indestructible until end of turn.</text>
-			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/61.png" num="62">SLA</set>
+			<set rarity="mythic" picurl="https://martin034.github.io/sets/SLA-files/img/61.png" num="73">SLA</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1259,6 +1259,343 @@ Whenever a creature you control deals combat damage to an opponent, Surge of Abr
 				<loyalty>5</loyalty>
 			</prop>
 			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Workform Singer</name>
+			<text>Energize 2 (When this creature deals combat damage to a player, you get two {E}.)
+{T}, {E}: Tap target creature.</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/62.png" num="19">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Crab Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vorinist Ardent</name>
+			<text>Lifelink
+Surgebinding — When this creature enters, if an enchantment entered under your control this turn, you gain 5 life.</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/63.png" num="16">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Willshaper Recruiter</name>
+			<text>When this creature enters, create a 1/1 white Knight creature token.</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/64.png" num="17">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Iriali Guide</name>
+			<text>Oath {1}{W} ({1}{W}, {T}: Transform this creature. If it is enchanted, it doesn&apos;t tap.)
+Vigilance
+---
+(Back): Adventurous Stoneward</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/65_front.png" num="8a">SLA</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Adventurous Stoneward</related>
+		</card>
+		<card>
+			<name>Adventurous Stoneward</name>
+			<text>When this creature transforms, create a 0/4 white Wall creature token with defender.
+Vigilance
+---
+(Front): Iriali Guide</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/65_back.png" num="8b">SLA</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Creature — Human Knight</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Iriali Guide</related>
+		</card>
+		<card>
+			<name>Alethi Fabrial Scholar</name>
+			<text>When this creature enters, choose up to two. You may choose the same mode more than once.
+• You get {E} (an energy counter).
+• Put a +1/+1 counter on target creature.
+• Create a 1/1 white Incarnation Enchantment creature.</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/66.png" num="6">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gemheart Pile</name>
+			<text>{T}: Add one mana of any color.
+{1}, {T}: Gain {E}{E} (Two energy counters).</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/67.png" num="75">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Cremling Forager</name>
+			<text>Kicker—pay {E}{E} (You may pay {E}{E} in addition to any other costs as you cast this spell.)
+When this creature enters, you may search your library for a basic land card, reveal it, then shuffle and put that card on top. If this spell was kicked, put that card onto the battlefield tapped instead.</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/68.png" num="2">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Crab Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gloryspren</name>
+			<text>Surgebinding — When this creature enters, if another enchantment entered under your control this turn, create a 1/1 white Knight creature token.</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/69.png" num="3">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Incarnation</type>
+				<maintype>Creature</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Chasmfiend</name>
+			<text>Trample
+This creature gets +1/+1 for each aura attached to it.</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/70.png" num="1">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Crab Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Soulcaster Fabrial</name>
+			<text>{5}, {T}, Sacrifice this artifact: Destroy target nonland permanent. You may sacrifice a permanent to reduce this ability&apos;s cost by that permanent&apos;s.</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/71.png" num="79">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Fourth Bridge</name>
+			<text>Flying
+Crew 4 (Tap any number of creatures you control with total power 4 or more: This Vehicle becomes an artifact creature until end of turn.)
+When this vehicle enters, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/72.png" num="74">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Shardblade</name>
+			<text>Equipped creature gets +2/+2 and has deathtouch.
+Equip {3}</text>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/73.png" num="77">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Shardplate</name>
+			<text>When this equipment enters, you get {E}{E}{E} (three energy counters).
+Equip {3}
+Equipped creature gets +2/+2
+{E}: Equipped creature has indestructible until end of turn.</text>
+			<set rarity="uncommon" picurl="https://martin034.github.io/sets/SLA-files/img/74.png" num="78">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Nightblood</name>
+			<text>When this equipment enters, you get {E}{E}{E}.
+During your upkeep, if Nightblood is equipped, pay {E} or sacrifice equipped creature.
+Equip {2}
+Equipped creature gets +3/+3 and has deathtouch, and &quot;whenever equipped creature blocks or becomes blocked by one or more creatures, exile those creatures&quot;.</text>
+			<set rarity="rare" picurl="https://martin034.github.io/sets/SLA-files/img/75.png" num="76">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Medical Warden</name>
+			<text>Oath {W} ({W}, {T}: Transform this creature. If it is enchanted, it doesn&apos;t tap.)
+Surgebinding — When this creature enters, choose one. If an enchantment entered under your control this turn, you may choose two instead —
+• Put a +1/+1 counter on target creature. It gains vigilance until end of turn.
+• Scry 3. You get {E} (an energy counter).
+---
+(Back): Truthwatcher Warden</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/76_front.png" num="12a">SLA</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Creature — Human Doctor</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Truthwatcher Warden</related>
+		</card>
+		<card>
+			<name>Truthwatcher Warden</name>
+			<text>Vigilance
+---
+(Front): Medical Warden</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/76_back.png" num="12b">SLA</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Creature — Human Cleric Knight</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Medical Warden</related>
+		</card>
+		<card>
+			<name>Kholin Honor Guard</name>
+			<text>Vigilance
+When this creature enters, create a 1/1 white Knight creature token, then put a +1/+1 counter on target Knight.</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/77.png" num="10">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Alethi Army</name>
+			<text>First strike
+When this creature enters, creatures you control get +1/+1 and gain first strike until end of turn.
+Plainscycling {2} ({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://martin034.github.io/sets/SLA-files/img/78.png" num="5">SLA</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>5W</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
 		</card>
 	</cards>
 </cockatrice_carddatabase>

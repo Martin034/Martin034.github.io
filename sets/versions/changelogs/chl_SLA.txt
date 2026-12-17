@@ -1,4 +1,71 @@
-﻿VERSION 3 CHANGELOG
+﻿VERSION 4 CHANGELOG
+====================
+
+Workform Singer added.
+Vorinist Ardent added.
+Willshaper Recruiter added.
+Iriali Guide added.
+Alethi Fabrial Scholar added.
+Gemheart Pile added.
+Cremling Forager added.
+Gloryspren added.
+Chasmfiend added.
+Soulcaster Fabrial added.
+The Fourth Bridge added.
+Shardblade added.
+Shardplate added.
+Nightblood added.
+Medical Warden added.
+Kholin Honor Guard added.
+Alethi Army added.
+
+
+To Kill
+
+Council of the Nine
+
+Stormform Singer
+
+Renewed Radiant
+
+Skybreaker Acolyte
+rules_text: Flying
+[i]Surgebinding[/i] — {T}: Exile target nonland permanent, then return it to the battlefield under its owner's control at the beginning of the next upkeep. Activate only if an enchantment you control entered this turn. => Flying
+[i]Surgebinding[/i] — {T}: Exile target nonland permanent, then return it to the battlefield under its owner's control at the beginning of your next upkeep. Activate only if an enchantment entered under your control this turn.
+
+Chiri-Chiri, Small Larkin
+
+The Stormfather
+
+Nahel Bond
+rules_text: Whenever a creature you control transforms, draw a card.
+Oath abilities of creatures you control cost {3} less to activate.
+[i]Surgebinding[/i] — As long as an enchantment entered the battlefield under your control this turn, transformed creatures you control get +1/+1. => Whenever a creature you control transforms, draw a card.
+Oath abilities of creatures you control cost {3} less to activate.
+[i]Surgebinding[/i] — As long as another enchantment entered under your control this turn, transformed creatures you control get +1/+1.
+
+Resurrected Thunderclast
+
+Nightwatcher's Boon
+
+The Heart of Urithiru
+
+Low-Nahn Soldier
+rules_text: Oath {2}{W} [i]({2}{W}, {T}: Transform this creature. If it is enchanted, it doesn't tap.)[/i]
+Vigilance => Oath {1}{W} [i]({1}{W}, {T}: Transform this creature. If it is enchanted, it doesn't tap.)[/i]
+Vigilance
+
+Shallan, Aspiring Thief
+
+Kaladin, the Wretch
+
+Surge of Division
+rules_text: [i]Surgebinding[/i] — At the beginning of your end step, if an enchantment you control entered this turn, each opponent loses X life, where X is the total mana value of enchantments you control. => [i]Surgebinding[/i] — At the beginning of your end step, if another enchantment entered under your control this turn, each opponent loses X life, where X is the number of enchantments you control.
+
+Odium's Champion
+
+
+VERSION 3 CHANGELOG
 ====================
 
 Windspren added.
